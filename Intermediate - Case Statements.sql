@@ -47,7 +47,7 @@ FROM parks_and_recreation.employee_salary;
 -- as you can see Ben is the only one who get's a bonus being he is d only in finanace.
 
 -- Join 
--- this is a amulti join table
+-- this is a multi join table
 SELECT * FROM parks_and_recreation.employee_demographics dem INNER JOIN parks_and_recreation.employee_salary sal ON dem.employee_id = sal.employee_id
 JOIN parks_and_recreation.parks_departments dept
 	ON dept.department_id = sal.dept_id;
